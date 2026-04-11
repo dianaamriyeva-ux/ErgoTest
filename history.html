@@ -1,0 +1,213 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-tertiary": "#675800",
+                  "on-surface-variant": "#adaaaa",
+                  "on-surface": "#ffffff",
+                  "on-tertiary-container": "#5d4f00",
+                  "surface-dim": "#0e0e0e",
+                  "primary-fixed": "#cffc00",
+                  "outline-variant": "#484847",
+                  "on-primary-fixed-variant": "#546800",
+                  "surface-bright": "#2c2c2c",
+                  "surface-container": "#1a1a1a",
+                  "on-primary-fixed": "#3b4a00",
+                  "on-tertiary-fixed": "#483d00",
+                  "surface-container-lowest": "#000000",
+                  "on-error-container": "#ffd2c8",
+                  "error-dim": "#d53d18",
+                  "background": "#0e0e0e",
+                  "surface": "#0e0e0e",
+                  "tertiary-container": "#fedf46",
+                  "on-secondary": "#505252",
+                  "secondary-container": "#454747",
+                  "secondary-fixed": "#e2e2e2",
+                  "on-primary-container": "#4b5e00",
+                  "surface-container-highest": "#262626",
+                  "primary": "#f4ffc8",
+                  "tertiary": "#ffeeab",
+                  "primary-container": "#cffc00",
+                  "primary-fixed-dim": "#c2ed00",
+                  "surface-tint": "#f4ffc8",
+                  "on-background": "#ffffff",
+                  "secondary-fixed-dim": "#d4d4d4",
+                  "error": "#ff7351",
+                  "primary-dim": "#c2ed00",
+                  "tertiary-dim": "#efd138",
+                  "on-secondary-fixed": "#3e4040",
+                  "outline": "#767575",
+                  "on-error": "#450900",
+                  "error-container": "#b92902",
+                  "secondary": "#e2e2e2",
+                  "tertiary-fixed-dim": "#efd138",
+                  "inverse-surface": "#fcf9f8",
+                  "inverse-primary": "#536600",
+                  "surface-container-low": "#131313",
+                  "inverse-on-surface": "#565555",
+                  "on-secondary-fixed-variant": "#5a5c5c",
+                  "on-secondary-container": "#d0d0d0",
+                  "secondary-dim": "#d4d4d4",
+                  "on-primary": "#536600",
+                  "surface-container-high": "#20201f",
+                  "surface-variant": "#262626",
+                  "tertiary-fixed": "#fedf46",
+                  "on-tertiary-fixed-variant": "#685900"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.125rem",
+                  "lg": "0.25rem",
+                  "xl": "0.5rem",
+                  "full": "0.75rem"
+          },
+          "fontFamily": {
+                  "headline": ["Inter"],
+                  "body": ["Inter"],
+                  "label": ["Inter"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .ergo-gauge {
+      background: conic-gradient(from 180deg at 50% 50%, #cffc00 78%, #20201f 78%);
+    }
+    .glass-effect {
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 w-full top-0 px-4 pt-4 bg-transparent">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#f4ffc8] hover:opacity-80 scale-95 transition-transform duration-150 cursor-pointer">settings</span>
+<h1 class="font-['Inter'] font-black tracking-tighter italic text-[#cffc00] text-lg">ERGONOMIC PRO</h1>
+</div>
+<span class="material-symbols-outlined text-[#f4ffc8] hover:opacity-80 scale-95 transition-transform duration-150 cursor-pointer">account_circle</span>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Hero Score Section -->
+<section class="flex flex-col items-center mb-12">
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Technical Gauge -->
+<div class="absolute inset-0 rounded-full ergo-gauge opacity-20"></div>
+<div class="absolute inset-4 rounded-full border-2 border-outline-variant/30 border-dashed"></div>
+<div class="relative z-10 flex flex-col items-center">
+<span class="text-[10px] font-label tracking-[0.2em] text-primary uppercase mb-1">Ergo Score</span>
+<div class="flex items-baseline">
+<span class="text-7xl font-black tracking-tighter text-primary-container">78</span>
+<span class="text-xl font-bold text-on-surface-variant ml-1">/100</span>
+</div>
+<span class="mt-2 px-3 py-1 bg-primary-container/10 text-primary-container text-[10px] font-bold rounded-full tracking-widest uppercase">Optimum Range</span>
+</div>
+<!-- Reticle Points -->
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-1 h-3 bg-primary-container"></div>
+<div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-1 h-3 bg-outline-variant"></div>
+</div>
+<div class="mt-8 text-center">
+<p class="text-on-surface-variant text-sm leading-relaxed max-w-xs mx-auto">
+          Analysis complete. Your posture is <span class="text-primary-container font-bold">Good</span>, but minor wrist adjustments are recommended to prevent fatigue.
+        </p>
+</div>
+</section>
+<!-- Category Grid -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
+<!-- Neck Card -->
+<div class="bg-surface-container-high/85 glass-effect p-5 rounded-xl border border-outline-variant/10">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">accessibility_new</span>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="text-[9px] font-bold tracking-tighter text-primary-container uppercase">Optimal</span>
+</div>
+</div>
+<h3 class="text-xs font-bold tracking-wider text-on-surface-variant uppercase mb-2">Neck</h3>
+<p class="text-[11px] text-on-surface/60 leading-snug">Neutral alignment maintained throughout session.</p>
+</div>
+<!-- Back Card -->
+<div class="bg-surface-container-high/85 glass-effect p-5 rounded-xl border border-outline-variant/10">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">airline_seat_recline_normal</span>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-tertiary-fixed"></div>
+<span class="text-[9px] font-bold tracking-tighter text-tertiary-fixed uppercase">Warning</span>
+</div>
+</div>
+<h3 class="text-xs font-bold tracking-wider text-on-surface-variant uppercase mb-2">Back</h3>
+<p class="text-[11px] text-on-surface/60 leading-snug">Slight slouch detected. Adjust lumbar support.</p>
+</div>
+<!-- Wrist Card -->
+<div class="bg-surface-container-high/85 glass-effect p-5 rounded-xl border border-outline-variant/10">
+<div class="flex justify-between items-start mb-6">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">front_hand</span>
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-error"></div>
+<span class="text-[9px] font-bold tracking-tighter text-error uppercase">Critical</span>
+</div>
+</div>
+<h3 class="text-xs font-bold tracking-wider text-on-surface-variant uppercase mb-2">Wrist</h3>
+<p class="text-[11px] text-on-surface/60 leading-snug">Extension angle exceeds 15°. Risk of strain.</p>
+</div>
+</section>
+<!-- Visual Evidence / Bento Area -->
+<div class="grid grid-cols-2 gap-4 mb-10">
+<div class="aspect-video bg-surface-container-low rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity" data-alt="Monochromatic high-contrast shot of a professional ergonomic office setup with subtle lime green digital wireframe overlays on the chair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBULFDgi3euq_9aJz6JjEYz78ze6ELx1iTSiETaq8EPeFuF0w2IW5NnVN7gg-tnqfweefFxOpX-ybFlSz2oBbMjBIV170ChygepHvtc2qzr63A3L__osJ8YzGhWzLuzBk-voNUrKlaEaWkHn0_d6fzOu-XxLTwmeYZM4HHENDs8o-i-DyG_7ELgj6GeJdBzSVm36sle2PyfXMdqlwLsRofIOzh3XF3LIT8LIIiBelY61DhhIXCzGBQZzvWO1SdeDhgba3p0OfqCEWqT"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-3 left-3">
+<span class="text-[9px] font-bold tracking-widest text-primary uppercase">Lateral View</span>
+</div>
+</div>
+<div class="aspect-video bg-surface-container-low rounded-2xl overflow-hidden relative group">
+<img class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity" data-alt="Close up top view of hands on a keyboard with technical digital measurement markers showing wrist angles in neon yellow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_s7KxyJs_x_tGuTZl9f0Ey8TdbZshL4fB6qQIf6sg36ai7pbfVXjF4-C78AcoI21Rc1gfh8qv1WLcMBejrTbrasHFqexFYlgwn62SqeyjnSm9MEW4u21OKIscSTB8q9JGvio0GQIEXL4qNIb7DIqAw-OAg7nTDMfmUGHCqtHmWkasM0IAoqIpvI8T0-wvjk07Pz6Bt4Tn27vhRn0Wi_N-oUE1iT0tl-1HM6tSttIJh1mH1ioi4ve-ck4_1dSavvdTmfi48LAbGAmt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-3 left-3">
+<span class="text-[9px] font-bold tracking-widest text-primary uppercase">Joint Mapping</span>
+</div>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full py-5 bg-primary-container text-on-primary-container font-black tracking-widest text-xs uppercase rounded-xl hover:scale-[0.98] transition-transform flex items-center justify-center gap-2">
+      View Full Report
+      <span class="material-symbols-outlined text-sm">arrow_forward_ios</span>
+</button>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#131313]/85 backdrop-blur-xl rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-[#f4ffc8]/40 p-2 hover:text-[#f4ffc8] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">videocam</span>
+<a href="analyze.html"><span class="font-['Inter'] font-medium tracking-widest uppercase text-[10px]">ANALYZE</span></a>
+</a>
+<a class="flex flex-col items-center justify-center text-[#f4ffc8]/40 p-2 hover:text-[#f4ffc8] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">help_center</span>
+<a href="index.html"></a><span class="font-['Inter'] font-medium tracking-widest uppercase text-[10px]">GUIDE</span></a>
+</a>
+<a class="flex flex-col items-center justify-center text-[#cffc00] p-2 bg-[#20201f] rounded-xl" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-['Inter'] font-medium tracking-widest uppercase text-[10px]">SCORES</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#f4ffc8]/40 p-2 hover:text-[#f4ffc8] transition-colors" href="#">
+<span class="material-symbols-outlined mb-1">history</span>
+<span class="font-['Inter'] font-medium tracking-widest uppercase text-[10px]">HISTORY</span>
+</a>
+</nav>
+</body></html>
